@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>早安健康延伸閱讀快捷鍵</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap');
+        
+        body {
+            background-color: #ffffff; /* 框框外的顏色維持白色 */
+            font-family: 'Noto Sans TC', sans-serif;
+        }
+        .brand-green { color: #78bf22; }
+        .bg-brand-green { background-color: #78bf22; }
+        .brand-dark-green { color: #527326; }
+        .brand-orange { color: #d2672d; }
+        .bg-brand-orange { background-color: #d2672d; }
+        
+        /* 讓卡片有活潑的漂浮感 */
+        .article-card {
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 2px solid transparent;
+        }
+        .article-card:hover {
+            transform: translateY(-3px) scale(1.02);
+            border-color: #78bf22;
+            box-shadow: 0 10px 20px -10px rgba(120, 191, 34, 0.2);
+        }
+        .article-card:active {
+            transform: scale(0.98);
+        }
+
+        /* 裝飾性的小圓點背景 */
+        .bg-dots {
+            background-image: radial-gradient(#78bf22 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.05;
+        }
+    </style>
+</head>
+<body class="relative min-h-screen p-4 flex flex-col items-center justify-center">
+    <div class="absolute inset-0 bg-dots -z-10"></div>
+
+    <div class="max-w-md w-full bg-[#f8fbf3] p-6 rounded-[2rem] shadow-xl border border-gray-100">
+        <div class="text-center mb-6">
+            <div class="inline-block bg-brand-green px-3 py-0.5 rounded-full text-white font-bold text-xs mb-2">
+                延伸閱讀
+            </div>
+            <h1 class="text-brand-dark-green text-xl font-black mb-2 tracking-tight">關於大掃除，你或許想知道⋯</h1>
+            <div class="w-12 h-1 bg-brand-orange mx-auto rounded-full opacity-60"></div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 mb-6">
+            
+            <a href="https://edh.tw/lohas/article/32266" target="_blank" class="article-card bg-gray-50 p-4 rounded-2xl shadow-sm flex flex-col items-center text-center">
+                <span class="text-[10px] border border-brand-green text-brand-green px-1.5 py-0.5 rounded mb-2">開運攻略</span>
+                <span class="font-bold text-gray-800 text-sm leading-tight">2026馬年大掃除開運攻略！</span>
+            </a>
+
+            <a href="https://edh.tw/articles/xsSauIo" target="_blank" class="article-card bg-gray-50 p-4 rounded-2xl shadow-sm flex flex-col items-center text-center">
+                <span class="text-[10px] border border-brand-green text-brand-green px-1.5 py-0.5 rounded mb-2">痠痛緩解</span>
+                <span class="font-bold text-gray-800 text-sm leading-tight">大掃除完腰痠脖子痛？</span>
+            </a>
+
+            <a href="https://edh.tw/articles/6aiPKyn" target="_blank" class="article-card bg-gray-50 p-4 rounded-2xl shadow-sm flex flex-col items-center text-center">
+                <span class="text-[10px] border border-brand-green text-brand-green px-1.5 py-0.5 rounded mb-2">長效整潔</span>
+                <span class="font-bold text-gray-800 text-sm leading-tight">大掃除沒多久又髒了？</span>
+            </a>
+
+            <a href="https://edh.tw/articles/6EOVBd0" target="_blank" class="article-card bg-gray-50 p-4 rounded-2xl shadow-sm flex flex-col items-center text-center">
+                <span class="text-[10px] border border-brand-green text-brand-green px-1.5 py-0.5 rounded mb-2">清潔技巧</span>
+                <span class="font-bold text-gray-800 text-sm leading-tight">居家清潔11式！除舊佈新好輕鬆</span>
+            </a>
+
+            <a href="https://edh.tw/articles/MXIBYRn" target="_blank" class="article-card bg-gray-50 p-4 rounded-2xl shadow-sm flex flex-col items-center text-center">
+                <span class="text-[10px] border border-brand-green text-brand-green px-1.5 py-0.5 rounded mb-2">家事撇步</span>
+                <span class="font-bold text-gray-800 text-sm leading-tight">擦玻璃5技巧亮晶晶</span>
+            </a>
+
+            <a href="https://edh.tw/articles/Y3BT2Z9" target="_blank" class="article-card bg-gray-50 p-4 rounded-2xl shadow-sm flex flex-col items-center text-center">
+                <span class="text-[10px] border border-brand-green text-brand-green px-1.5 py-0.5 rounded mb-2">廚房除垢</span>
+                <span class="font-bold text-gray-800 text-sm leading-tight">廚房水槽不刷不搓自動去污！</span>
+            </a>
+
+        </div>
+
+        <div class="pt-4 border-t border-brand-green/20 flex flex-col items-center gap-2">
+            <div class="flex items-center gap-2">
+                <img src="https://media-edh-cdn.h2u.io/image/article/default/jsw2xk35Dlg1iWM9mG6nWTqj8Sy4Q0r1GeIgPuLb.png" 
+                    alt="早安健康 Logo" class="h-8 object-contain">
+                <div class="h-4 w-px bg-gray-300"></div>
+                <span class="text-gray-400 text-xs tracking-wide">每天都做得到的健康</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
